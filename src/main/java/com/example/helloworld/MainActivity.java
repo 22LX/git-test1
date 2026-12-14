@@ -22,13 +22,13 @@ public class MainActivity extends AppCompatActivity {
         Button btnCount = findViewById(R.id.button);
         btnCount.setOnClickListener(v -> {
             count++;
-            btnCount.setText(String.valueOf(count));
+            btnCount.setText("史佳曦的计数器：" + count);
         });
 
         Button btnReset = findViewById(R.id.resetButton);
         btnReset.setOnClickListener(v -> {
             count = 0;
-            btnCount.setText("0");
+            btnCount.setText("史佳曦的计数器：0");
         });
 
     }
