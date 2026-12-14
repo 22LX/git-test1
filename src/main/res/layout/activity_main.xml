@@ -1,48 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+    <!-- 吴金熙 2026/12/14 15：42 -->
+
+    <Button
+        android:id="@+id/btnSun"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:layout_marginTop="216dp"
+        android:text="吴金熙的计数器："
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
     <TextView
-        android:id="@+id/HelloWorld"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        android:textColor="#D57272"
-        android:textSize="34sp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.223" />
+        android:id="@+id/tvSun"
+        android:layout_width="141dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btnSun"
+        app:layout_constraintTop_toTopOf="@id/btnSun" />
+
+    <!-- 吴俊俞 2026/12/14 添加第二个计数器 -->
 
     <Button
-        android:id="@+id/button"
+        android:id="@+id/btnWjy"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="108dp"
-        android:text="史佳曦的计数器：0"
-        android:textSize="30sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
+        android:layout_marginStart="60dp"
+        android:layout_marginTop="320dp"
+        android:text="吴俊俞的计数器："
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/HelloWorld" />
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvWjy"
+        android:layout_width="141dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btnWjy"
+        app:layout_constraintTop_toTopOf="@id/btnWjy" />
+
+    <!-- 黎明辉 2026/12/14 添加第三个计数器 -->
 
     <Button
-        android:id="@+id/resetButton"
+        android:id="@+id/btnLmh"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="44dp"
-        android:background="#569AD3"
-        android:text="清零"
-        android:textSize="16sp"
+        android:layout_marginStart="60dp"
+        android:layout_marginTop="424dp"
+        android:text="黎明辉的计数器："
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvLmh"
+        android:layout_width="141dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btnLmh"
+        app:layout_constraintTop_toTopOf="@id/btnLmh" />
+
+    <!-- 罗佳鑫 2026/12/14 添加第四个计数器 -->
+
+    <Button
+        android:id="@+id/btnLjx"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:layout_marginTop="528dp"
+        android:text="罗佳鑫的计数器："
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvLjx"
+        android:layout_width="141dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btnLjx"
+        app:layout_constraintTop_toTopOf="@id/btnLjx" />
+
+    <!-- 史佳曦 2026/12/14 添加第五个计数器 -->
+
+    <Button
+        android:id="@+id/btnSjx"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:layout_marginTop="632dp"
+        android:backgroundTint="#00ACC1"
+        android:text="史佳曦的计数器："
+        android:textColor="#FFFFFF"
         android:textStyle="bold"
-        app:icon="@android:drawable/btn_dialog"
-        app:layout_constraintStart_toStartOf="@+id/button"
-        app:layout_constraintTop_toBottomOf="@+id/button" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSjx"
+        android:layout_width="141dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        android:textColor="#00ACC1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/btnSjx"
+        app:layout_constraintTop_toTopOf="@id/btnSjx" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="147dp"
+        android:layout_marginTop="88dp"
+        android:layout_marginEnd="186dp"
+        android:layout_marginBottom="107dp"
+        android:scaleX="2"
+        android:scaleY="2"
+        android:text="第2组计数器"
+        app:layout_constraintBottom_toTopOf="@+id/btnSun"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
