@@ -2,6 +2,10 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
+// 兼容 Android Studio 同步：IDE 会在每个模块请求此任务以解析 Kotlin DSL 脚本模型。
+// 纯 Java 模块（未应用 Kotlin 插件）在该任务缺失时会报 "Multiple build operations failed"。
+tasks.register("prepareKotlinBuildScriptModel")
+
 android {
     namespace = "com.example.helloworld"
     compileSdk {
